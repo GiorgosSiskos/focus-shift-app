@@ -121,7 +121,7 @@ function DashboardContent() {
           setDistractedSeconds(prev => prev + 1);
           setContinuousFatigueSeconds(0);
           startNeuroAudio(); // Ενεργοποίηση Lo-Fi Ήχου Focus αυτόματα
-        } else if (state !== 'distracted') {
+        } else  {
           stopNeuroAudio(); // Κλείσιμο ήχου αν διορθωθεί
         }
 
